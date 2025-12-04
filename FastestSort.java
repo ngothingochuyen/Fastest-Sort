@@ -107,24 +107,6 @@ public class FastestSort {
 		return new int[] { lt, gt + 1 };
 	}
 
-	static int medianOfThree(double[] a, int i, int j, int k) {
-		if (a[i] < a[j]) {
-			if (a[j] < a[k])
-				return j;
-			else if (a[i] < a[k])
-				return k;
-			else
-				return i;
-		} else {
-			if (a[i] < a[k])
-				return i;
-			else if (a[j] < a[k])
-				return k;
-			else
-				return j;
-		}
-	}
-
 	static void insertionSort(double[] a, int l, int r) {
 		for (int i = l + 1; i <= r; i++) {
 			double key = a[i];
@@ -142,5 +124,6 @@ public class FastestSort {
 		a[i] = a[j];
 		a[j] = t;
 	}
+
 
 }
